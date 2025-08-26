@@ -32,8 +32,10 @@ SECRET_KEY = os.environ.get("SECRET_KEY")
 DEBUG = False
 
 ALLOWED_HOSTS = [
-    "localhost", "127.0.0.1", "https://haris-notes.vercel.app",
-    "https://notes-app-3z4s.onrender.com",
+    "localhost",
+    "127.0.0.1",
+    "haris-notes.vercel.app",
+    "notes-app-3z4s.onrender.com",
 ]
 
 REST_FRAMEWORK = {
