@@ -32,8 +32,8 @@ SECRET_KEY = os.environ.get("SECRET_KEY")
 DEBUG = False
 
 ALLOWED_HOSTS = [
-    "localhost", "127.0.0.1",
-    "YOUR-BACKEND-DOMAIN.tld",
+    "localhost", "127.0.0.1", "https://haris-notes.vercel.app",
+    "https://notes-app-3z4s.onrender.com",
 ]
 
 REST_FRAMEWORK = {
@@ -154,12 +154,12 @@ DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 CORS_ALLOW_ALL_ORIGINS = False
 CORS_ALLOWED_ORIGINS = [
     "http://localhost:5173",
-    "https://YOUR-FRONTEND-DOMAIN.tld",
+    "https://haris-notes.vercel.app",
 ]
 CORS_ALLOW_CREDENTIALS = True
 CSRF_TRUSTED_ORIGINS = [
-    "https://YOUR-BACKEND_DOMAIN.tld",
-    "https://YOUR-FRONTEND-DOMAIN.tld",
+    "https://notes-app-3z4s.onrender.com",
+    "https://haris-notes.vercel.app",
 ]
 
 SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https")
